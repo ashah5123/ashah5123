@@ -10,7 +10,8 @@
 
 ## About Me
 
-I build ML systems end-to-end — from retrieval pipeline design and LLM evaluation to distributed training infrastructure and production serving. My current focus is on RAG evaluation tooling and neural retrieval systems, specifically quantifying pipeline quality before anything reaches production. I work across the full stack when the system demands it: FastAPI backends, Go job queues, real-time frontends. Every project here runs, ships, and has real eval metrics attached to it.
+I build across the stack — ML systems, backend infrastructure, data pipelines, and real-time applications. Some projects are deeply statistical 
+(causal inference, drift detection, experiment design), others are systems heavy (distributed job queues, neural retrieval, training infrastructure). What ties them together is a bias toward production: things that deploy, scale, and come with real evaluation metrics.
 
 ---
 
